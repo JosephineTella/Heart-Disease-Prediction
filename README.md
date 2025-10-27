@@ -1,4 +1,5 @@
 # Heart Disease Predicition
+<img width="278" height="180" alt="image" src="https://github.com/user-attachments/assets/536e09a1-1ce1-4a7a-b581-2ca0462b14b5" />
 
 ### Introduction
 Cardiovascular diseases remain one of the leading causes of morbidity and mortality globally. According to the World Health Organization (WHO), heart disease accounts for approximately 17.9 million deaths each year, representing 32% of all global deaths. Early prediction and diagnosis are critical to reducing mortality rates and improving patient outcomes. Traditional diagnostic methods, while effective, are often time-consuming, costly, and subject to human error.
