@@ -2,50 +2,53 @@
 <img width="278" height="180" alt="image" src="https://github.com/user-attachments/assets/536e09a1-1ce1-4a7a-b581-2ca0462b14b5" />
 
 ### Introduction
-Cardiovascular diseases remain one of the leading causes of morbidity and mortality globally. According to the World Health Organization (WHO), heart disease accounts for approximately 17.9 million deaths each year, representing 32% of all global deaths. Early prediction and diagnosis are critical to reducing mortality rates and improving patient outcomes. Traditional diagnostic methods, while effective, are often time-consuming, costly, and subject to human error.
-Machine learning (ML), a subfield of artificial intelligence (AI), offers a data-driven approach that can assist in detecting hidden patterns in large datasets. By analyzing multiple clinical and demographic variables, ML algorithms can predict the likelihood of heart disease more efficiently and accurately. This study explores the use of machine learning techniques in predicting heart disease cases, using relevant patient attributes to build predictive models that can aid clinicians in decision-making.
-Statement of the Problem
+High morbidity and mortality rates are associated with cardiovascular diseases. Up to 19.8 million deaths were reported in 2022 by the World Health Organization (WHO) which accounts for 32% of deaths globally. A large number of cardiovascular diseases can be prevented by detecting them early enough.  The use of traditional diagnostic methods for the diagnosis of cardiovascular disease is faced with setbacks such as high cost, time-consuming and being easily prone to human error. 
 
-Despite advances in medical science, timely detection of heart disease remains a challenge, especially in regions with limited diagnostic resources. Many patients are diagnosed only after experiencing severe symptoms or complications, reducing their chances of effective treatment. Conventional diagnostic procedures, such as angiography and stress testing, are expensive and might not be readily available in many healthcare centers.
-Moreover, medical professionals often rely on experience-based judgment, which can be subjective and prone to error. Therefore, there is a pressing need for an intelligent, automated system that can analyze patient data and predict the likelihood of heart disease with high accuracy. Machine learning offers a viable solution to this problem by leveraging data analytics to assist clinicians in early detection and preventive intervention.
+However, machine learning, which is a subset of artificial intelligence (AI), provides a data-driven approach by detecting patterns and trends in datasets via analysis of multiple clinical and demographic variables that can be used to predict the possibility of heart diseases. This study aims to employ machine learning techniques in predicting heart disease cases from relevant datasets that can assist in decision-making.
+
+### Statement of the Problem
+
+Early detection of heart disease has been one of the major challenges faced in detecting the disease, particularly in areas without adequate diagnostic resources. In most cases, diagnosis is done after complications or severe symptoms set in, which reduces of a patient receiving effective treatment. Medical professionals who don’t have access to standard diagnostic equipment might have to make medical decisions based on the outcomes of past heart disease cases. This approach is prone to errors and has created the need to explore innovative ways of analyzing data and predicting the occurrence of health diseases on time with a high degree of accuracy. Machine learning provides a platform in which insights derived from appropriate datasets can assist in predicting the probability of patients developing heart disease as early as possible. 
 
 ### Significance of the Study
-The significance of this study lies in its potential to improve healthcare delivery through technology-assisted diagnosis. The use of machine learning in predicting heart disease can:
-•	Enhance early detection of cardiovascular conditions, enabling timely medical intervention.
-•	Reduce diagnostic costs by minimizing the reliance on expensive laboratory and imaging tests.
-•	Assist healthcare professionals in decision-making through reliable, data-driven insights.
-•	Provide personalized healthcare by identifying key risk factors unique to each patient.
-•	Contribute to research in computational medicine and predictive analytics, fostering innovation in medical informatics.
+
+Healthcare delivery with the aid of AI-assisted diagnosis can be enhanced in the following ways;
+•	Utilizing machine learning for the early prediction of heart disease cases 
+•	Minimized costs in diagnosis especially on imaging and laboratory tests.
+•	Providing healthcare professions in making data-driven decisions form insights provided by AI-assisted diagnosis 
+•	Enabling personalized healthcare based on specific risk factors that are exclusive to each patient 
 
 ### Aim and Objectives
-- **Aim:**
-To develop and evaluate machine learning models for the prediction of heart disease based on patient data.
-
+- **Aim:** To develop and evaluate machine learning models for the prediction of heart disease cases based on patient data.
+  
 - **Objectives:**
-  - To collect and preprocess a dataset containing relevant patient attributes related to heart disease.
-  - To perform exploratory data analysis (EDA) to identify patterns and correlations among variables.
-  - To train and compare multiple machine learning models (such as Logistic Regression, Random Forest, Support Vector Machine, XGBoost etc) for heart disease prediction.
-  - To evaluate model performance using metrics such as accuracy, precision, recall and f1-score.
-  - To identify the most significant features contributing to heart disease prediction.
-   
+  -  To acquire and preprocess a dataset having relevant patient attributes related to heart disease.
+  
+  -  To identify patterns and trends in the dataset via exploratory data analysis (EDA).
+    
+  -  To train, optimize and evaluate various machine learning models (such as Logistic Regression, Random Forest, Support Vector Machine, XGBoost etc) for heart disease prediction.
+  -  To evaluate and compare the performance of the models using metrics such as accuracy, precision, recall and f1-score.
+  -  To identify the features contributing to heart disease prediction via feature importance analysis and SHAP.
+ 
 ### Methodology
-The methodology involves a systematic approach consisting of data collection, preprocessing, analysis, model training, and evaluation. The process is summarized as follows:
+
+The methodology used involved a step-by-step process from data collection to model evaluation. The processes are summarized as follows:
 
   - **Data Collection:**
-The dataset used for this study was obtained from the publicly available UCI Heart Disease Repository. It contains 303 patient records with attributes such as age, gender, chest pain type (cp), resting blood pressure (trestbps), serum cholesterol (chol), fasting blood sugar (fbs), resting ECG results (restecg), maximum heart rate achieved (thalach), exercise-induced angina (exang), ST depression (oldpeak), and target (indicating the presence or absence of heart disease).
+The dataset used was obtained from UCI Heart Disease Repository and it has 303 patient records with variables such as age, gender, chest pain type (cp), resting blood pressure (trestbps) etc).
 
   - **Data Preprocessing:**
 Data preprocessing involved the following steps:
-      - **Handling Missing Values:** missing data were imputed using the median or mode depending on the variable type.
-      - **Outlier Detection and Treatment:** outliers were identified using the Interquartile Range (IQR) and capped to  minimize distortion.
-      - **Encoding Categorical Variables:** features such as gender and chest pain type were encoded using label encoding or one-hot encoding.
-      - **Feature Scaling:** continuous variables were standardized using Standard Scaler to ensure uniformity in model training.
+      - **Handling Missing Values:** Depending on the variable type, median and mode were used to replace missing data.
+      - **Encoding Categorical Variables:** label encoding was used to encode categorical features such as chest pain type and gender.
+      - **Feature Scaling:** To ensure uniformity, Standard Scaler was used for standardizing continuous variables to ensure uniformity while training the models.
 
   - **Exploratory Data Analysis (EDA):**
-EDA was conducted to understand the data distribution, detect correlations, and visualize class imbalances. Heatmaps, histograms, and boxplots were used to identify relationships between variables and the target feature. This stage provided insights into which factors most strongly influence heart disease.
+The dataset was analyzed using EDA which encompasses the use of visualization plots such as boxplots, barplots, heatmaps etc to detect the relationships between the variables and the target feature. Also, to visualize class imbalances, identify correlations and how data is distributed.
+
 
   - **Model Development:**
-The dataset was split into training (80%) and testing (20%) subsets. Several machine learning algorithms were implemented:
+The dataset was split into two sets: training (80%) and testing (20%) subsets. The following machine learning models were employed:
 
      - Stochastic Gradient Descent (SGD)
        
@@ -61,20 +64,11 @@ The dataset was split into training (80%) and testing (20%) subsets. Several mac
        
      - XGBoost Classifier
        
-Each model was trained using the training set and validated using cross-validation techniques to avoid overfitting.
+The models were trained and validated using cross-validation techniques to prevent overfitting.
 
   - **Model Evaluation:**
-Model performance was assessed using standard evaluation metrics:
-
-  - Accuracy: Proportion of correctly classified instances.
-  - Precision: Measure of positive predictive power.
-  - Recall (Sensitivity): Ability of the model to identify true positive cases.
-  - F1-Score: Harmonic mean of precision and recall.
-  
-Confusion matrices were plotted to visualize performance across models. Feature importance analysis was conducted using SHAP (SHapley Additive exPlanations) to interpret model predictions and identify key contributors to heart disease risk.
-
-  - **Model Optimization:**
-The best-performing model was fine-tuned using GridSearchCV to identify optimal hyperparameters that maximize predictive performance. Parameters such as tree depth, number of estimators, and learning rate were adjusted.
+    
+Model performance was evaluated using standard evaluation metrics. Also, confusion matrices were plotted to visualize all the models performance and they were optimized using GridSearchCV to discover optimal hyperparameters that can maximize their predictive performance. Feature importance analysis was done to identify the key contributors to heart disease cases and evaluate how they contribute to the model’s prediction.
 
 ### Project Visualization
 ####  i. Feature Correlation Matrix
@@ -121,14 +115,14 @@ In conclusion, integrating machine learning models into healthcare systems can g
 
 ### References
 
-Ranan, P., Kumar, A., & Sharma, S. (2025). Machine learning algorithms for heart disease diagnosis: A systematic review. Elsevier Digital Health & Diagnostics, 2(1). https://doi.org/10.1016/j.dig.2025.00004
- 
-Budihal, P. (2025). A systematic review of machine-learning models for cardiac disease prediction. International Journal of Computer Applications, 186(63). 
-IJCA
-
 Abdulrahman, S., & colleagues (2024). Machine-learning based prediction models for cardiovascular events using lifestyle and clinical data. European Heart Journal – Digital Health, 6(1), 7. 
 OUP Academic
 
+Budihal, P. (2025). A systematic review of machine-learning models for cardiac disease prediction. International Journal of Computer Applications, 186(63). 
+IJCA
+
 Paharia, P. T. (2024). New machine-learning model achieves breakthrough in heart disease prediction with over 95% accuracy. Scientific Reports.
+
+Ranan, P., Kumar, A., & Sharma, S. (2025). Machine learning algorithms for heart disease diagnosis: A systematic review. Elsevier Digital Health & Diagnostics, 2(1). https://doi.org/10.1016/j.dig.2025.00004
 
 World Health Organization. (2021, June). Cardiovascular diseases (CVDs) fact sheet. https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)
